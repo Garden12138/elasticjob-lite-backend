@@ -1,0 +1,11 @@
+# ignore target folder
+target/
+logs/
+# ignore Eclipse files
+.settings/
+build/
+.classpath
+.project
+*.class
+.idea
+*.iml
