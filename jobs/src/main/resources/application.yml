@@ -1,0 +1,23 @@
+server:
+  port: ${SERVER_PORT:9999}
+  servlet:
+    context-path: /jobs
+
+spring:
+  application:
+    name: ${APPLICATION_NAME:jobs}
+
+elasticjob:
+  tracing:
+    type: RDB
+  reg-center:
+#    server-lists: ${ZK_HOST:172.17.0.2}:${ZK_PORT:2181}
+    server-lists: ${ZK_HOST:159.75.138.212}:${ZK_PORT:2181}
+    namespace: dev-jobs
+  jobs:
+    demoJob:
+      elasticJobClass: com.garden.jobs.DemoJob
+      cron: 0 0 1 * * ?
+      shardingTotalCount: 1
+      disabled: true
+      overwrite: false
