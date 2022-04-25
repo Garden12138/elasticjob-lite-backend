@@ -16,6 +16,7 @@
 
     <properties>
         <elasticjob-lite.version>3.1.0-SNAPSHOT</elasticjob-lite.version>
+        <docker-maven-plugin.version>1.2.2</docker-maven-plugin.version>
     </properties>
 
     <dependencies>
@@ -39,7 +40,7 @@
             <plugin>
                 <groupId>com.spotify</groupId>
                 <artifactId>docker-maven-plugin</artifactId>
-                <version>${docker.maven.plugin.version}</version>
+                <version>${docker-maven-plugin.version}</version>
                 <executions>
                     <execution>
                         <id>build-image</id>
