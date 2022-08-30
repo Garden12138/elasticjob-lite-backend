@@ -11,7 +11,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>elasticjob-lite-backend</artifactId>
+    <artifactId>jobs</artifactId>
     <packaging>jar</packaging>
 
     <properties>
